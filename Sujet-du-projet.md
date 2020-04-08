@@ -4,7 +4,7 @@ PROJET M1 2020
 
 Au choix ;)  à faire en groupe de 2-4 personnes 
 
-## Points obligatoires ( sauf un au choix ) 
+## Points obligatoires ( Il est possible de ne pas respecter 1 point dans la liste au choix ) 
 
 * Symfony (Obligatoire 100%)
 * Une base de donnée ( Mysql où MongoDb (Base mongo gratuite https://docs.atlas.mongodb.com/reference/free-shared-limitations/ )
