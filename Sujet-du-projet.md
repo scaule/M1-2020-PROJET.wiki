@@ -31,4 +31,6 @@ ME FAIRE UNE PR SUR LE README DU PROJET SOUS LA FORME :
 
 Sujet du projet : Mini description ->  Prénom (Compte github), Prénom (Compte github), etc -> Lien vers le projet github
 
+## Notation 
 
+Todo 
