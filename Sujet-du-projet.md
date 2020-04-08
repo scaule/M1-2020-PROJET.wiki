@@ -14,7 +14,7 @@ Au choix ;)  à faire en groupe de 2-4 personnes
 
 ## Fonctionnement du projet 
 
-Le projet dois être hébergé sur le compte github d'une personne du groupe, les autres membres ont accès au projet.
+Le projet doit être hébergé sur le compte github d'une personne du groupe, les autres membres ont accès au projet.
 Vous devez avoir un Readme avec le nom du projet et la description + toutes informations importantes pour comprendre le projet.
 
 ## Workflow Git
