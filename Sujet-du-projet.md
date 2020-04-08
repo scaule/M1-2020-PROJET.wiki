@@ -12,6 +12,14 @@ Au choix ;)  à faire en groupe de 2-4 personnes
 * Utilisation d'un bundle de la liste minimum ( EasyAdmin, ApiPlatform, Sylius ( pas un bundle mais ça compte ) 
 * Avoir un système de compte ( login/register )
 
+## Fonctionnement du projet 
+
+Le projet dois être hébergé sur le compte github d'une personne du groupe, les autres membres ont accès au projet.
+
+### Workflow Git : 
+
+Une branche pour votre développement et à la fin une pull request pour le merge dans master avec review par un autre membre du groupe ( c'est un point important pour la qualité du projet ) 
+
 ## Hébergement
 
 à voir avec vous 
