@@ -10,17 +10,18 @@ Au choix ;)  à faire en groupe de 2-4 personnes
 * Une base de donnée ( Mysql où MongoDb (Base mongo gratuite https://docs.atlas.mongodb.com/reference/free-shared-limitations/ )
 * Utilisation d'au moins une api 
 * Utilisation d'un bundle de la liste minimum ( EasyAdmin, ApiPlatform, Sylius ( pas un bundle mais ça compte ) 
-* Avoir un système de compte ( login/register )
+* Avoir un système de compte utilisateur ( login/register )
 
 ## Fonctionnement du projet 
 
 Le projet dois être hébergé sur le compte github d'une personne du groupe, les autres membres ont accès au projet.
+Vous devez avoir un Readme avec le nom du projet et la description + toutes informations importantes pour comprendre le projet.
 
-### Workflow Git : 
+## Workflow Git
 
-Une branche pour votre développement et à la fin une pull request pour le merge dans master avec review par un autre membre du groupe ( c'est un point important pour la qualité du projet ) 
+Une branche pour votre développement avec une pull request pour le merge dans master avec review par un autre membre du groupe ( c'est un point important pour la qualité du projet ) 
 
-## Hébergement
+## Hébergement du projet
 
 à voir avec vous 
 
