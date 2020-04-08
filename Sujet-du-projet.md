@@ -1,21 +1,27 @@
 PROJET M1 2020 
 
-## Sujet 
+## Sujet (4 cours donc gros projet)  
 
 Au choix ;)  à faire en groupe de 2-4 personnes 
 
 ## Points obligatoires ( Il est possible de ne pas respecter 1 point dans la liste au choix ) 
 
 * Symfony (Obligatoire 100%)
-* Une base de donnée ( Mysql où MongoDb (Base mongo gratuite https://docs.atlas.mongodb.com/reference/free-shared-limitations/ )
+* Une base de donnée ( Mysql ou MongoDb (Base mongo gratuite https://docs.atlas.mongodb.com/reference/free-shared-limitations/ )
 * Utilisation d'au moins une api 
-* Utilisation d'un bundle de la liste minimum ( EasyAdmin, ApiPlatform, Sylius ( pas un bundle mais ça compte ) 
-* Avoir un système de compte utilisateur ( login/register )
+* Utilisation d'un bundle de la liste minimum ( EasyAdmin, ApiPlatform, Sylius ( pas un bundle mais ça compte ) )
+* Avoir un système de compte utilisateur ( login / register )
 
 ## Fonctionnement du projet 
 
 Le projet doit être hébergé sur le compte github d'une personne du groupe, les autres membres ont accès au projet.
 Vous devez avoir un Readme avec le nom du projet et la description + toutes informations importantes pour comprendre le projet.
+
+## Coding Style obligatoire :)
+
+https://www.php-fig.org/psr/psr-2/
+
+Max 20 lignes par méthodes. 
 
 ## Workflow Git
 
