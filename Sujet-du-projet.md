@@ -11,6 +11,7 @@ Au choix ;)  à faire en groupe de 2-4 personnes
 * Utilisation d'au moins une api 
 * Utilisation d'un bundle de la liste minimum ( EasyAdmin, ApiPlatform, Sylius ( pas un bundle mais ça compte ) )
 * Avoir un système de compte utilisateur ( login / register )
+* Utilisation des formulaires Symfony
 
 ## Fonctionnement du projet 
 
