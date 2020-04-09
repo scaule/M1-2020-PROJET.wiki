@@ -20,7 +20,7 @@ Vous devez avoir un Readme avec le nom du projet et la description + toutes info
 
 ## Coding Style obligatoire :)
 
-https://www.php-fig.org/psr/psr-2/
+https://www.php-fig.org/psr/psr-2/ ou https://www.php-fig.org/psr/psr-12/
 
 Max 20 lignes par méthodes. 
 
