@@ -34,7 +34,7 @@ Une branche pour votre développement avec une pull request pour le merge dans m
 
 ## Groupes 
 
-ME FAIRE UNE PR SUR LE README DU PROJET SOUS LA FORME : 
+ME FAIRE UNE PR SUR LE README DE CE PROJET SOUS LA FORME : 
 
 Sujet du projet : Mini description ->  Prénom (Compte github), Prénom (Compte github), etc -> Lien vers le projet github
 
